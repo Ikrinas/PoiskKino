@@ -1,0 +1,11 @@
+<resources>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="accent">#E50914</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="secondary">#8E8E93</color>
+    <color name="outline">#363636</color>
+    <color name="error">#FF777D</color>
+    <color name="selected">#351518</color>
+</resources>
